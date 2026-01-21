@@ -7,5 +7,15 @@ import { Component } from '@angular/core';
   styleUrls: ['./square.component.scss']
 })
 export class SquareComponent {
-  rando = Math.random();
+  value: 'X' | 'O' | null = null;
+
+  toggle(){
+    if(this.value === null){
+      this.value = 'X';
+    }else if(this.value === 'X'){
+      this.value = 'O';
+    }else{
+      this.value = 'X';
+    }
+  }
 }
