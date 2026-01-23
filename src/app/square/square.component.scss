@@ -1,0 +1,23 @@
+button {
+    width: 100px;
+    height: 100px;
+    font-size: 2rem;
+    font-weight: bold;
+    border: 2px solid #333333;
+    border-radius: 6px;
+    background: white;
+    cursor: pointer;
+    outline: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.15s ease-in-out;
+
+    &:hover {
+        background: #f3f3f3;
+    }
+
+    &:active {
+        background: #e8e8e8;
+    }
+}

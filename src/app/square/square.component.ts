@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 
 @Component({
   selector: 'app-square',
@@ -7,12 +7,14 @@ import { Component } from '@angular/core';
   styleUrls: ['./square.component.scss']
 })
 export class SquareComponent {
-  value: 'X' | 'O' = Math.random() > 0.5 ? 'X' : 'O';
+  @Input() value: 'X' | 'O' | null = null;
 
   toggle() {
-    if (this.value === 'X') {
+    if (this.value === null) {
+      this.value = 'X';
+    } else if(this.value === 'X'){
       this.value = 'O';
-    } else {
+    }else{
       this.value = 'X';
     }
   }
