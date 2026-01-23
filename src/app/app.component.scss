@@ -9,6 +9,7 @@
 }
 
 .board{
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
     gap: 10px;
 }
