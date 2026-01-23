@@ -9,5 +9,5 @@ import { SquareComponent } from "./square/square.component";
   styleUrls: ['./app.component.scss']
 })
 export class AppComponent {
-  
+  squares = Array(9).fill(null);
 }
