@@ -1,15 +1,11 @@
 :host{
     display: flex;
-    height: 100vh;
-    width: 100vw;
-    justify-content: center;
-    align-items: center;
+    min-height: 100vh;
     background: #fafafa;
     font-family: 'Inter', sans-serif;
 }
 
 .board{
-    display: grid;
-    grid-template-columns: repeat(3, 100px);
-    gap: 10px;
+    width: 350px;
+    margin: 0 auto;
 }
