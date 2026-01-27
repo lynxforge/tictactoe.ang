@@ -1,9 +1,18 @@
-<div class="container text-center mt-5 board">
-    <div class="row row-cols-3 g-3 justify-content-center">
-        @for(s of squares; track $index){
-            <div class="col d-flex justify-content-center">
-                <app-square></app-square>
-            </div>
-        }
-    </div>
+<h1>Tic Tac Toe</h1>
+
+<div class="board">
+    @for (square of squares; let i = $index; track i){
+    <app-square [value]="square" (clicked)="makeMove(i)">
+    </app-square>
+    }
 </div>
+
+<div class="status">
+    @if(!winner){
+    <p><h1>{{ currentPlayer }}</h1>
+    }@else{
+    <p>Winner: {{ winner }}</p>
+    }
+</div>
+
+<button class="reset" (click)="reset()">Reset</button>

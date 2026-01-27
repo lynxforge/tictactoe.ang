@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Input, Output, EventEmitter } from '@angular/core';
 
 @Component({
   selector: 'app-square',
@@ -7,15 +7,6 @@ import { Component } from '@angular/core';
   styleUrls: ['./square.component.scss']
 })
 export class SquareComponent {
-  value: 'X' | 'O' | null = null;
-
-  toggle() {
-    if (this.value === null) {
-      this.value = 'X';
-    } else if(this.value === 'X'){
-      this.value = 'O';
-    }else{
-      this.value = 'X';
-    }
-  }
+  @Input() value: 'X' | 'O' | null = null;
+  @Output() clicked = new  EventEmitter<void>();
 }

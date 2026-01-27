@@ -1,11 +1,53 @@
-:host{
-    display: flex;
-    min-height: 100vh;
-    background: #fafafa;
-    font-family: 'Inter', sans-serif;
+h1 {
+    text-align: center;
 }
 
-.board{
-    width: 350px;
+.board {
+    display: grid;
+    width: 330px;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+    margin: 20px auto;
+}
+
+.reset {
+    display: block;
+    margin: 20px auto;
+    padding: 8px 16px;
+    font-size: 18px;
+}
+
+.status {
+    text-align: center;
+    font-size: 1.3rem;
+    margin-top: 0px;
+    margin-bottom: 22px;
+    font-weight: 600;
+
+    span {
+        padding: 2px 6px;
+        border-radius: 4px;
+        background: #222222;
+        color: white;
+    }
+}
+
+.reset {
+    display: block;
     margin: 0 auto;
+    padding: 10px 22px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+
+    &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 14px rgba(0, 0, 0, 0.25);
+    }
+
+    &:active {
+        transform: scale(0.97);
+    }
 }
